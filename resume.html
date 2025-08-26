@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jeet Kumar Singh — Resume</title>
+<style>
+  /* ---------- Base ---------- */
+  :root { --text:#111; --muted:#555; --line:#222; --accent:#000; }
+  html,body{ background:#fff; color:var(--text); font:14px/1.35 "Segoe UI", Roboto, Arial, sans-serif; }
+  body{ max-width: 800px; margin: 24px auto; padding: 0 18px; }
+  *{ box-sizing: border-box; }
+
+  /* ---------- Print (A4) ---------- */
+  @page { size: A4; margin: 14mm 14mm 14mm 14mm; }
+  @media print {
+    body { margin: 0; padding: 0; }
+    a { color: inherit; text-decoration: none; }
+  }
+
+  /* ---------- Header ---------- */
+  .header { text-align:center; }
+  .name { font-size: 26px; font-weight: 700; letter-spacing: .3px; }
+  .sub { margin-top: 4px; color: var(--muted); }
+  .contact { margin-top: 6px; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+  .contact a, .contact span { color: var(--text); text-decoration:none; }
+  .contact a:hover { text-decoration: underline; }
+  hr.rule { border: 0; height: 1px; background: var(--line); margin: 10px 0 12px; }
+
+  /* ---------- Sections ---------- */
+  .section { margin-top: 12px; }
+  .section-title {
+    font-variant: small-caps;
+    letter-spacing: .8px;
+    font-weight: 700;
+    margin: 6px 0 4px;
+  }
+  .item { margin: 6px 0; }
+  .flex { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .role { font-weight:600; }
+  .meta { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+  .bullets { margin: 4px 0 0 16px; }
+  .bullets li { margin: 2px 0; }
+
+  /* ---------- Inline tags ---------- */
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+  .tag { border:1px solid var(--line); padding:2px 6px; border-radius:4px; font-size:12px; }
+
+  /* ---------- Two-column list for skills if needed ---------- */
+  .cols-2 { columns: 2; column-gap: 18px; }
+  @media (max-width:640px){ .cols-2 { columns:1; } }
+</style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="name">Jeet Kumar Singh</div>
+    <!-- <div class="sub">B.Tech — Computer Science & Engineering</div> -->
+    <div class="contact">
+      <a href="mailto:jeetkumarsingh07india@gmail.com">jeetkumarsingh07india@gmail.com</a>
+      <span>•</span>
+      <span>+91 92799 75875</span>
+      <span>•</span>
+      <a href="https://www.linkedin.com/in/jeet-kumar-singh-7b0a98210/">linkedin.com/in/jeet-kumar-singh</a><br>
+      <span></span>
+      <a href="https://github.com/Jeetsingh07">github.com/Jeetsingh07</a>
+      <!-- <span>•</span>
+      <span>India</span> -->
+    </div>
+    <!-- Horizontal line under header -->
+    <hr class="rule">
+  </header>
+
+  <!-- ===== Education ===== -->
+  <section class="section">
+    <div class="section-title">Education</div>
+    <div class="item flex">
+      <div>
+        <div class="role">B.Tech, Computer Science & Engineering — CGC University,Mohali</div>
+        <div class="meta">CGPA: 7/10</div>
+      </div>
+      <div class="meta">2024 – 2028</div>
+    </div>
+    <div class="item flex">
+      <div>
+        <div class="role">Senior Secondary (XII) — RDH High School</div>
+        <div class="meta">PCM • 84%</div>
+      </div>
+      <div class="meta">2022-2024</div>
+    </div>
+    <!-- <hr class="rule"> -->
+    <div class="item flex">
+    <div>
+      <div class="role">Secondary (X) — RDH High School</div>
+      <div class="meta">Percentage: 76%</div>
+    </div>
+    <div class="meta">2022</div>
+  </div>
+
+  </section>
+
+  <!-- ===== Skills ===== -->
+   <hr class="rule">
+  <section class="section">
+    <div class="section-title"> Tech Stack And Skills</div>
+    <div class="tags">
+     <ul>
+        <li> HTML</li>
+        <li> CSS</li>
+        <li> JavaScript</li>
+        <li>JAVA(basic)
+        <li>Python(basic)</li>
+        <li>c</li>
+        <li>Git & GitHub</li>
+        </li>
+     </ul>
+
+    <hr class="rule">
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section">
+    <div class="section-title">Projects</div>
+
+    <div class="item">
+      <div class="flex">
+        <div class="role">RKM , Rajgir</div>
+        <div class="meta">2025</div>
+      </div>
+      <div class="meta">HTML, CSS,  • Moderation workflow • Responsive UI</div>
+      <ul class="bullets">
+        <li>Designed and developed a responsive portfolio website using pure HTML and CSS.</li>
+        <li>Implemented a structured layout with navigation bar, about, projects, and contact sections.</li>
+        <li>Applied CSS styling techniques (flexbox, margins, paddings, colors) for a clean and modern look.
+        </li>
+        <li>Used semantic HTML tags to improve accessibility and SEO readability.</li>
+        <li>Practiced file structuring and linking external CSS for scalability.</li>
+        <li>Tested responsiveness across different screen sizes for better user experience.</li>
+      </ul>
+    </div>
+     <div class="role">To-Do List Web App — HTML, CSS, JavaScript</div>
+        <div class="meta">2025</div>
+      </div>
+      <ul>
+        <li>Built a responsive To-Do List application with features like add, mark complete, delete, and filter tasks (All/Active/Completed).</li>
+        <li>Implemented auto-save using LocalStorage, ensuring tasks persist without manual saving.</li>
+        <li>Added Import/Export (JSON) functionality for easy backup and restore of user data.</li>
+        <li>Deployed the project on GitHub Pages, enabling live access and easy sharing.</li>
+      </ul>
+
+    <!-- <div class="item">
+      <div class="flex">
+        <div class="role">AI Chatbot for FAQs</div>
+        <div class="meta">2024</div>
+      </div>
+      <div class="meta">Python • NLP (basic) • Flask</div>
+      <ul class="bullets">
+        <li>Handled FAQ intents with cosine similarity over TF-IDF; added fallback clarification prompts.</li>
+        <li>Containerized with simple Dockerfile; CI to auto-deploy on pushes.</li>
+      </ul> -->
+    </div>
+    <hr class="rule">
+  </section>
+
+  <!-- ===== Experience (Internships) ===== -->
+  <!-- <section class="section">
+    <div class="section-title">Experience</div>
+
+    <div class="item">
+      <div class="flex">
+        <div class="role">Web Developer Intern — XYZ Company</div>
+        <div class="meta">Jun 2024 – Aug 2024</div>
+      </div>
+      <ul class="bullets">
+        <li>Converted Figma to responsive HTML/CSS; reduced CSS size by <b>28%</b>.</li>
+        <li>Wrote reusable components and utility classes; improved Lighthouse accessibility from 78 → 95.</li>
+      </ul>
+    </div>
+    <hr class="rule"> -->
+  </section>
+
+  <!-- ===== Achievements ===== -->
+  <!-- <section class="section">
+    <div class="section-title">Achievements</div>
+    <ul class="bullets">
+      <li>1st place, Coding Hackathon 2023 (120+ teams).</li>
+      <li>Certified: Data Analysis with Python (Coursera).</li>
+    </ul>
+    <hr class="rule">
+  </section> -->
+
+  <!-- ===== Positions of Responsibility / Activities (optional) ===== -->
+  <!-- <section class="section">
+    <div class="section-title">Positions of Responsibility</div>
+    <div class="item flex">
+      <div class="role">Coordinator — Programming Club, XYZ Institute</div>
+      <div class="meta">2023 – 2024</div>
+    </div>
+    <ul class="bullets">
+      <li>Organized weekly DS/A sessions; grew participation from 20 → 75 students.</li>
+    </ul> -->
+  </section>
+  <!-- ===== Certifications ===== -->
+<section class="section">
+  <div class="section-title">Certifications</div>
+
+  <div class="item">
+    <ul class="bullets">
+     <li>Empowering The Cloud Era <b>
+        Google Cloud</b>
+     </li>
+    </ul>
+  </div>
+
+  <hr class="rule">
+</section>
+
+  <section>
+    <div class="section-title">Hobbies & Interests</div>
+    <ul class="bullets">
+      <li>Photography/Videography</li>
+      <li>Coding</li>
+      <li>Playing Cricket</li>
+      <li>Traveling</li>
+      
+  </section>
+
+</body>
+</html>
